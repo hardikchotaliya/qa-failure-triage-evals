@@ -1,0 +1,21 @@
+{
+  "name": "qa-failure-triage-evals",
+  "version": "1.0.0",
+  "description": "AI agent that triages Playwright failures, with an eval harness that measures how often it is right",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hardikchotaliya/qa-failure-triage-evals.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hardikchotaliya/qa-failure-triage-evals/issues"
+  },
+  "homepage": "https://github.com/hardikchotaliya/qa-failure-triage-evals#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
