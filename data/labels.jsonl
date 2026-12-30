@@ -1,0 +1,1 @@
+{"id":"001","test":"tests/sort.spec.ts","store":"with-bugs","label":"product_bug","reason":"Choosing Price (Low - High) lists the most expensive items first, and the same test passes on the healthy store, so the sort is broken, not the test."}
