@@ -1,1 +1,8 @@
 {"id":"001","test":"tests/sort.spec.ts","store":"with-bugs","label":"product_bug","reason":"Choosing Price (Low - High) lists the most expensive items first, and the same test passes on the healthy store, so the sort is broken, not the test."}
+{"id":"002","test":"tests/header.spec.ts > home link points to the home page","store":"with-bugs","label":"product_bug","reason":"Home link pointing to the contact page instead of the Homepage, On healthy store its working fine! Hence it is product-bug. As on Healthy store its working, hence!."}
+{"id":"003","test":"tests/header.spec.ts > contact link has the right text","store":"with-bugs","label":"TODO","reason":"TODO"}
+{"id":"004","test":"tests/header.spec.ts > sign in link opens the login page","store":"with-bugs","label":"test_bug","reason":"Locator is incorrect in test file. Locator test file looking for is not in the page, which means locator is either updated or incorrect in test file!."}
+{"id":"005","test":"tests/product.spec.ts > plus button raises the quantity to 2","store":"with-bugs","label":"TODO","reason":"TODO"}
+{"id":"006","test":"tests/product.spec.ts > search for pliers shows results","store":"with-bugs","label":"TODO","reason":"TODO"}
+{"id":"007","test":"tests/product.spec.ts > sorting by price updates the list","store":"with-bugs","label":"TODO","reason":"TODO"}
+{"id":"008","test":"tests/home.spec.ts > home page shows at least one product","store":"localhost","label":"TODO","reason":"TODO"}
