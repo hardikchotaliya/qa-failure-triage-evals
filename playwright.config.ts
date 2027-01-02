@@ -27,8 +27,6 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     baseURL: process.env.STORE_URL ?? 'https://practicesoftwaretesting.com',
-    actionTimeout: 10000,
-    actionTimeout: 10000,
     actionTimeout: 5000,
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
